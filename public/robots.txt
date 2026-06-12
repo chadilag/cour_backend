@@ -1,0 +1,10 @@
+<<<<<<< HEAD
+<<<<<<< HEAD
+# https://www.robotstxt.org/robotstxt.html
+=======
+>>>>>>> fbefb25 (add_projct)
+=======
+# https://www.robotstxt.org/robotstxt.html
+>>>>>>> bebaddb67cbe11efd9c1485703f8284e4a0b1f19
+User-agent: *
+Disallow:
